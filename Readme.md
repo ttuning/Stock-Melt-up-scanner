@@ -128,6 +128,8 @@ The report shows the latest available session and flags download failures, offli
 
 Signals describe historical price behavior. They do not predict returns, incorporate company fundamentals or event calendars, or enforce stop losses. Review the report alongside your own research and risk limits.
 
+Current automated run:  https://ttuning.github.io/Stock-Melt-up-scanner/
+
 ## Running automatically
 
 The `--no-browser` option supports unattended execution. Scheduling, keeping the updated cache between runs, and publishing the HTML report must be configured separately. This script does not itself create a GitHub Actions schedule or publish a GitHub Pages site.
