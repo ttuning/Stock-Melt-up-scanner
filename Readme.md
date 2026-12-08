@@ -1,4 +1,4 @@
-# Melt-Up Lifecycle Scanner
+# [Melt-Up Lifecycle Scanner](https://ttuning.github.io/Stock-Melt-up-scanner/)
 
 A Python stock scanner that looks for sustained price momentum and tracks what happens after a signal appears. It produces a color-coded HTML report showing developing trends, cooling momentum, and technical breakdowns.
 
