@@ -6,7 +6,7 @@ on:
     # Weekdays at 11:17 UTC: 6:17 a.m. EST / 7:17 a.m. EDT.
     - cron: '17 11 * * 1-5'
     - cron: '43 12 * * 1-5'
-    - cron: '12 15 * * 1-5'
+    - cron: '20 10 * * 1-5'
   
 permissions:
   contents: read
