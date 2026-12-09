@@ -1,0 +1,180 @@
+Ticker,Sector,Group,Theme
+AAPL,Technology,Hardware and IT services,Technology
+ABNB,Consumer Cyclical,Travel and leisure,Consumer
+ABVX,Healthcare,Biotech and pharmaceuticals,Healthcare
+ACHR,Industrials,Aviation,Aerospace
+ADBE,Technology,Enterprise software,Software
+ADI,Technology,Semiconductors,AI
+ADSK,Technology,Enterprise software,Software
+AFRM,Financial Services,Fintech,Fintech
+AI,Technology,Cloud and enterprise AI,AI
+ALNY,Healthcare,Biotech and pharmaceuticals,Healthcare
+ALT,Healthcare,Biotech and pharmaceuticals,Healthcare
+AMAT,Technology,Chip equipment and design,AI
+AMD,Technology,Semiconductors,AI
+AMZN,Consumer Cyclical,Cloud and retail,AI
+ANET,Technology,Data center hardware,AI
+ANSS,Technology,Enterprise software,Software
+APP,Communication Services,Media and gaming,Media
+ARM,Technology,Semiconductors,AI
+ARQQ,Technology,Quantum computing,Quantum
+ASML,Technology,Chip equipment and design,AI
+ASTS,Industrials,Space,Space
+AVGO,Technology,Semiconductors,AI
+AXON,Industrials,Defense,Defense
+BBAI,Technology,Cloud and enterprise AI,AI
+BEAM,Healthcare,Biotech and pharmaceuticals,Healthcare
+BIIB,Healthcare,Biotech and pharmaceuticals,Healthcare
+BILI,Communication Services,Media and gaming,Media
+BKR,Energy,Oilfield services,Energy
+BMBL,Communication Services,Media and gaming,Media
+BNTX,Healthcare,Biotech and pharmaceuticals,Healthcare
+CCJ,Energy,Uranium and fuel,Power and nuclear
+CDNS,Technology,Chip equipment and design,AI
+CDW,Technology,Hardware and IT services,Technology
+CEG,Utilities,Electric power,Power and nuclear
+CHKP,Technology,Cybersecurity,Cybersecurity
+CHWY,Consumer Cyclical,Retail and ecommerce,Consumer
+COIN,Financial Services,Digital assets,Crypto
+CRCL,Financial Services,Digital assets,Crypto
+CRSP,Healthcare,Biotech and pharmaceuticals,Healthcare
+CRWD,Technology,Cybersecurity,Cybersecurity
+CSX,Industrials,Transport,Industrials
+CTAS,Industrials,Business services,Industrials
+CVNA,Consumer Cyclical,Retail and ecommerce,Consumer
+CYBR,Technology,Cybersecurity,Cybersecurity
+DASH,Consumer Cyclical,Delivery and mobility,Consumer
+DDOG,Technology,Enterprise software,Software
+DELL,Technology,Data center hardware,AI
+DKNG,Consumer Cyclical,Travel and leisure,Consumer
+DLTR,Consumer Cyclical,Retail and ecommerce,Consumer
+DNA,Healthcare,Biotech and pharmaceuticals,Healthcare
+DXCM,Healthcare,Medical devices and diagnostics,Healthcare
+EA,Communication Services,Media and gaming,Media
+EBAY,Consumer Cyclical,Retail and ecommerce,Consumer
+EDIT,Healthcare,Biotech and pharmaceuticals,Healthcare
+ETN,Industrials,Data center infrastructure,AI
+ETSY,Consumer Cyclical,Retail and ecommerce,Consumer
+EXC,Utilities,Electric power,Power and nuclear
+FAST,Industrials,Business services,Industrials
+FIVN,Technology,Enterprise software,Software
+FTNT,Technology,Cybersecurity,Cybersecurity
+FVRR,Industrials,Business services,Industrials
+GD,Industrials,Defense,Defense
+GFS,Technology,Semiconductors,AI
+GLXY,Financial Services,Digital assets,Crypto
+GOOG,Communication Services,Internet platforms,AI
+GOOGL,Communication Services,Internet platforms,AI
+GTLB,Technology,Enterprise software,Software
+HIMS,Healthcare,Digital health,Healthcare
+HOOD,Financial Services,Fintech,Fintech
+HPE,Technology,Data center hardware,AI
+HWM,Industrials,Defense,Defense
+IBIT,Fund,Bitcoin ETF,Crypto
+IDXX,Healthcare,Medical devices and diagnostics,Healthcare
+ILMN,Healthcare,Medical devices and diagnostics,Healthcare
+INSM,Healthcare,Biotech and pharmaceuticals,Healthcare
+IONQ,Technology,Quantum computing,Quantum
+ISRG,Healthcare,Medical devices and diagnostics,Healthcare
+JD,Consumer Cyclical,Retail and ecommerce,Consumer
+JOBY,Industrials,Aviation,Aerospace
+KHC,Consumer Defensive,Food,Consumer
+KLAC,Technology,Chip equipment and design,AI
+KTOS,Industrials,Defense,Defense
+KYMR,Healthcare,Biotech and pharmaceuticals,Healthcare
+LCID,Consumer Cyclical,Automotive,EV
+LEU,Energy,Uranium and fuel,Power and nuclear
+LIN,Basic Materials,Industrial gases,Materials
+LLY,Healthcare,Biotech and pharmaceuticals,Healthcare
+LMT,Industrials,Defense,Defense
+LRCX,Technology,Chip equipment and design,AI
+LULU,Consumer Cyclical,Retail and ecommerce,Consumer
+LUNR,Industrials,Space,Space
+LYFT,Consumer Cyclical,Delivery and mobility,Consumer
+MAR,Consumer Cyclical,Travel and leisure,Consumer
+MARA,Financial Services,Digital assets,Crypto
+MELI,Consumer Cyclical,Retail and ecommerce,Consumer
+META,Communication Services,Internet platforms,AI
+MRNA,Healthcare,Biotech and pharmaceuticals,Healthcare
+MRVL,Technology,Semiconductors,AI
+MSFT,Technology,Cloud and enterprise AI,AI
+MSTR,Financial Services,Digital assets,Crypto
+MTCH,Communication Services,Media and gaming,Media
+MU,Technology,Semiconductors,AI
+NET,Technology,Cybersecurity,Cybersecurity
+NFLX,Communication Services,Media and gaming,Media
+NNE,Industrials,Nuclear technology,Power and nuclear
+NOC,Industrials,Defense,Defense
+NRG,Utilities,Electric power,Power and nuclear
+NTES,Communication Services,Media and gaming,Media
+NTLA,Healthcare,Biotech and pharmaceuticals,Healthcare
+NVDA,Technology,Semiconductors,AI
+ODFL,Industrials,Transport,Industrials
+OKLO,Industrials,Nuclear technology,Power and nuclear
+OKTA,Technology,Cybersecurity,Cybersecurity
+ON,Technology,Semiconductors,AI
+OPEN,Real Estate,Property platforms,Real estate
+PANW,Technology,Cybersecurity,Cybersecurity
+PATH,Technology,Enterprise software,Software
+PAYX,Industrials,Business services,Industrials
+PDD,Consumer Cyclical,Retail and ecommerce,Consumer
+PINS,Communication Services,Media and gaming,Media
+PL,Industrials,Space,Space
+PLTR,Technology,Cloud and enterprise AI,AI
+PWR,Industrials,Data center infrastructure,AI
+QBTS,Technology,Quantum computing,Quantum
+QLYS,Technology,Cybersecurity,Cybersecurity
+QUBT,Technology,Quantum computing,Quantum
+RBLX,Communication Services,Media and gaming,Media
+RCAT,Industrials,Defense,Defense
+RDDT,Communication Services,Media and gaming,Media
+REGN,Healthcare,Biotech and pharmaceuticals,Healthcare
+RGTI,Technology,Quantum computing,Quantum
+RIOT,Financial Services,Digital assets,Crypto
+RIVN,Consumer Cyclical,Automotive,EV
+RKLB,Industrials,Space,Space
+ROP,Industrials,Business services,Industrials
+RPD,Technology,Cybersecurity,Cybersecurity
+RTX,Industrials,Defense,Defense
+S,Technology,Cybersecurity,Cybersecurity
+SANA,Healthcare,Biotech and pharmaceuticals,Healthcare
+SERV,Industrials,Robotics,Robotics
+SHOP,Consumer Cyclical,Retail and ecommerce,Consumer
+SIRI,Communication Services,Media and gaming,Media
+SMCI,Technology,Data center hardware,AI
+SMMT,Healthcare,Biotech and pharmaceuticals,Healthcare
+SMR,Industrials,Nuclear technology,Power and nuclear
+SNAP,Communication Services,Media and gaming,Media
+SNDK,Technology,Data center hardware,AI
+SNPS,Technology,Chip equipment and design,AI
+SOFI,Financial Services,Fintech,Fintech
+SOUN,Technology,Cloud and enterprise AI,AI
+SPCE,Industrials,Space,Space
+STX,Technology,Data center hardware,AI
+SYM,Industrials,Robotics,Robotics
+TEAM,Technology,Enterprise software,Software
+TENB,Technology,Cybersecurity,Cybersecurity
+TGTX,Healthcare,Biotech and pharmaceuticals,Healthcare
+TLN,Utilities,Electric power,Power and nuclear
+TSLA,Consumer Cyclical,Automotive,EV
+TSM,Technology,Semiconductors,AI
+TTWO,Communication Services,Media and gaming,Media
+U,Technology,Enterprise software,Software
+UBER,Consumer Cyclical,Delivery and mobility,Consumer
+UPWK,Industrials,Business services,Industrials
+UUUU,Energy,Uranium and fuel,Power and nuclear
+VKTX,Healthcare,Biotech and pharmaceuticals,Healthcare
+VRNS,Technology,Cybersecurity,Cybersecurity
+VRSK,Industrials,Business services,Industrials
+VRT,Industrials,Data center infrastructure,AI
+VRTX,Healthcare,Biotech and pharmaceuticals,Healthcare
+VST,Utilities,Electric power,Power and nuclear
+W,Consumer Cyclical,Retail and ecommerce,Consumer
+WBD,Communication Services,Media and gaming,Media
+WDAY,Technology,Enterprise software,Software
+WDC,Technology,Data center hardware,AI
+WIX,Technology,Enterprise software,Software
+XEL,Utilities,Electric power,Power and nuclear
+XYZ,Financial Services,Fintech,Fintech
+Z,Real Estate,Property platforms,Real estate
+ZS,Technology,Cybersecurity,Cybersecurity
