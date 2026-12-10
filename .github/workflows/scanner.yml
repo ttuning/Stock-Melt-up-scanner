@@ -39,7 +39,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p _site
-          cp MeltUpScanner_v8.html _site/index.html
+          cp MeltUpScanner_v9.html _site/index.html
           touch _site/.nojekyll
 
       - name: Preserve updated price cache and scan history
@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- StockPriceHistory.zip MeltUpHistory_v8.zip
+          git add -- StockPriceHistory.zip MeltUpHistory_v9.zip
           if ! git diff --cached --quiet; then
             git commit -m 'Update scanner price cache and history'
             git push origin "HEAD:${GITHUB_REF_NAME}"
