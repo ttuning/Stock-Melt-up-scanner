@@ -92,7 +92,15 @@ def download_prices(tickers,args,today):
         return yf.download(ts,**kw,interval='1d',auto_adjust=False,actions=True,group_by='ticker',threads=4,progress=False)
     def extract(data,t):
         h=data[t].copy() if isinstance(data.columns,pd.MultiIndex) else data.copy()
-        h=h.dropna(subset=['Close']); h.index=pd.DatetimeIndex(h.index).tz_localize(None).normalize(); h=h[h.index.date<today]
+        #h=h.dropna(subset=['Close']); h.index=pd.DatetimeIndex(h.index).tz_localize(None).normalize(); h=h[h.index.date<today]
+        h = h.dropna(subset=['Close'])
+        h.index = pd.DatetimeIndex(h.index).tz_localize(None).normalize()
+        now_et = pd.Timestamp.now(tz='America/New_York')
+
+        if now_et.hour >= 17:
+           h = h[h.index.date <= today]
+        else:
+           h = h[h.index.date < today]
         return h
     for start,ts in groups.items():
         for i in range(0,len(ts),25):
