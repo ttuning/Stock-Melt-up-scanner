@@ -1,4 +1,4 @@
-"""Presentation-only enhancement for scanner V8.3."""
+"""Presentation-only enhancement for scanner V9.2."""
 import csv, json
 
 def enhance_dashboard(style, dashboard, holdings, root):
@@ -10,7 +10,7 @@ def enhance_dashboard(style, dashboard, holdings, root):
                 groups[r['Ticker'].strip().upper()] = [r.get(k,'').strip() or 'Unclassified' for k in ('Sector','Group','Theme')]
     meta=[dict(ticker=str(t), holding=t in holdings, groups=groups.get(t,['Unclassified']*3)) for t in dashboard['Ticker']]
     payload=json.dumps(meta).replace('<','\\u003c')
-    return '<!doctype html><html><head><meta charset="utf-8"><title>Melt-up scanner V8.3</title>'+CSS+'</head><body>'+CONTROLS+style.to_html()+'<script>const meta='+payload+';'+JS+'</script></body></html>'
+    return '<!doctype html><html><head><meta charset="utf-8"><title>Melt-up scanner V9.2</title>'+CSS+'</head><body>'+CONTROLS+style.to_html()+'<script>const meta='+payload+';'+JS+'</script></body></html>'
 
 CSS='''<style>body{font:14px Arial,sans-serif;margin:16px;color:#222} #controls{position:sticky;top:0;background:white;padding:12px 0;z-index:3;display:flex;flex-wrap:wrap;gap:10px;align-items:center} input,select,button{font:inherit;padding:7px} th{cursor:pointer} td a{color:white;text-decoration:underline} .group-row td{background:#dce3eb!important;text-align:left!important;font-weight:bold;padding:9px} #summary{margin:10px 0;overflow:auto} #summary table{border-collapse:collapse} #summary td,#summary th{padding:5px 9px;border:1px solid #ddd;text-align:right} #summary th:first-child,#summary td:first-child{text-align:left} #summary tr.active-group td{background:#e8f4e9} #summary td.active-count{font-weight:bold;color:#216b37} caption{font-weight:bold;padding:12px} </style>'''
 CONTROLS='''<div id="controls"><label>Find ticker <input id="search" placeholder="e.g. NVDA"></label><label>Stage <select id="stage"></select></label><label>Group by <select id="mode"><option value="-1">Original / flat</option><option value="2">Theme</option><option value="1">Industry group</option><option value="0">Sector</option></select></label><label>Group <select id="group"></select></label><button id="reset">Reset</button><span id="count"></span></div><details id="summary"><summary>Group stage summary (all stocks)</summary><div id="summaryBody"></div></details>'''
