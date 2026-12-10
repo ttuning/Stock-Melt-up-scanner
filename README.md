@@ -1,4 +1,4 @@
-# Melt-Up Lifecycle Scanner — V9.2
+# [Melt-Up Lifecycle Scanner](https://ttuning.github.io/Stock-Melt-up-scanner/)
 
 A Python stock scanner that discovers emerging uptrends across a broad watchlist and tracks their lifecycle from initial trend formation through deterioration and breakdown. It generates an interactive, color-coded HTML dashboard for daily research.
 
