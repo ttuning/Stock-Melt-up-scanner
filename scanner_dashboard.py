@@ -22,7 +22,7 @@ const stages=['WATCH','EARLY','DEVELOPING','CONFIRMED','COOLING','EXHAUSTION','B
 let sort=-1, dir=1;
 function options(el,values){el.replaceChildren(new Option('All',''),...values.map(v=>new Option(v,v)));}
 options($('stage'),[...new Set(rows.map(r=>r.values[si]))].sort());
-for(const r of rows){const a=document.createElement('a');a.href='https://finance.yahoo.com/quote/'+encodeURIComponent(r.ticker)+'/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=r.ticker;r.node.cells[ti].replaceChildren(a);}
+for(const r of rows){const a=document.createElement('a');a.href='https://finance.yahoo.com/quote/'+encodeURIComponent(r.ticker)+'/chart/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=r.ticker;r.node.cells[ti].replaceChildren(a);}
 function groupName(r){return +$('mode').value<0?'All stocks':r.groups[+$('mode').value];}
 function refreshGroups(){options($('group'),[...new Set(rows.map(groupName))].sort());$('group').disabled=+$('mode').value<0;}
 function cmp(a,b){if(sort<0)return a.i-b.i;const x=a.values[sort],y=b.values[sort];const missing=v=>!v||v==='—'||v==='nan';if(missing(x)||missing(y))return Number(missing(x))-Number(missing(y))||a.i-b.i;const num=v=>Number(v.replace(/[$,%x]/g,''));const numeric=/^[+$\-\d]/.test(x)&&/^[+$\-\d]/.test(y)&&Number.isFinite(num(x))&&Number.isFinite(num(y));return dir*(numeric?num(x)-num(y):x.localeCompare(y,undefined,{numeric:true}))||a.i-b.i;}
