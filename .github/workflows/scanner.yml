@@ -4,9 +4,11 @@ on:
   workflow_dispatch:
   schedule:
     # Weekdays at 11:17 UTC: 6:17 a.m. EST / 7:17 a.m. EDT.
-    - cron: '17 11 * * 1-5'
-    - cron: '43 12 * * 1-5'
-      
+    - cron: '17 20 * * 1-5'
+      timezone: 'America/New_York'
+    - cron: '43 22 * * 1-5'
+      timezone: 'America/New_York'
+    
 permissions:
   contents: read
 
